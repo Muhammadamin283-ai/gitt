@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Testing Engineer</title>
+    <link rel="stylesheet" href="./sass/style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <section class="job-tabs">
+      <div class="tabs-container">
+        <div class="tab-buttons">
+          <button class="tab-btn active green" data-tab="details">
+            Details
+          </button>
+          <button class="tab-btn blue" data-tab="requirements">
+            Requirements
+          </button>
+          <button class="tab-btn yellow" data-tab="responsibilities">
+            Responsibilities
+          </button>
+        </div>
+
+        <div class="tab-content">
+          <!-- DETAILS -->
+          <div class="tab-item active" id="details">
+            <p>
+              • Create highly engaging multimedia content for digital
+              platforms.<br />
+              • Publish and manage posts across multiple social media
+              channels.<br />
+              • Monitor analytics, engagement metrics and improve content
+              strategy.<br />
+              • Conduct research on industry trends to create fresh and unique
+              ideas.<br />
+              • Manage audio/video design and optimize quality for all
+              platforms.<br />
+              • Collaborate with cross-functional teams to produce impactful
+              campaigns.<br />
+              • Create animation & graphics using modern tools for branding.
+            </p>
+          </div>
+
+          <!-- REQUIREMENTS -->
+          <div class="tab-item" id="requirements">
+            <p>
+              • 3+ years of experience in digital content creation or media
+              production.<br />
+              • Strong knowledge of Adobe Photoshop, Illustrator, After Effects,
+              Figma.<br />
+              • Understanding of social media algorithms (TikTok, Instagram,
+              LinkedIn).<br />
+              • Strong communication & presentation skills.<br />
+              • Ability to work under tight deadlines.<br />
+              • Knowledge of SEO basics & online marketing trends.
+            </p>
+          </div>
+
+          <!-- RESPONSIBILITIES -->
+          <div class="tab-item" id="responsibilities">
+            <p>
+              • Lead content creation for all media channels including TikTok,
+              YouTube, and Instagram.<br />
+              • Plan, organize & execute media campaigns aligned with company
+              goals.<br />
+              • Maintain brand consistency and visual identity in every
+              project.<br />
+              • Set weekly content calendars and reporting strategies.<br />
+              • Develop high-quality 2D/3D animations for marketing and
+              promotional use.<br />
+              • Coordinate with design, marketing & product teams for full
+              workflow.
+            </p>
+          </div>
+        </div>
+      </div>
+      <script>
+        const buttons = document.querySelectorAll(".tab-btn");
+        const contents = document.querySelectorAll(".tab-item");
+
+        buttons.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            buttons.forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+
+            contents.forEach((c) => c.classList.remove("active"));
+            document.getElementById(btn.dataset.tab).classList.add("active");
+          });
+        });
+      </script>
+    </section>
+  </body>
+</html>
